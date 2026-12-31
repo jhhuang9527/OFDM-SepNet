@@ -1,2 +1,1 @@
-# Please download the dataset and place it in this folder.
-Download link: https://drive.google.com/file/d/1L13CVa_BHWe9kbeZ5mpJiBsOHJzZgbfU/view?usp=drive_link
+# You can generate them yourself, or ask me for them by email and place them in this folder.
